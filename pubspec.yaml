@@ -1,0 +1,31 @@
+name: signup_app
+description: A simple Flutter Signup Form project with validation, avatar picker, and animations.
+publish_to: 'none' # Remove this line if you plan to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI & Animation
+  cupertino_icons: ^1.0.8
+  confetti: ^0.7.0   # Optional - for celebratory animation
+  flutter_animate: ^4.5.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^4.0.0
+
+flutter:
+
+  uses-material-design: true
+
+  # If you plan to use images later, uncomment below and add your assets folder.
+  # assets:
+  #   - assets/images/
